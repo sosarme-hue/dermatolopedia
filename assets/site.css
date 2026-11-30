@@ -695,3 +695,10 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .prose pre,.prose code{overflow-wrap:anywhere}
 .prose{overflow-wrap:break-word}
 .prose a{overflow-wrap:anywhere}
+/* buscador de la cabecera */
+.hsearch{margin:0 0 0 8px;flex:0 1 190px;min-width:120px;position:relative}
+.hsearch input{width:100%;font:15px var(--sans);padding:8px 12px 8px 32px;border:1px solid var(--line);border-radius:20px;background:var(--bg,#fff) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2376636c' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 11px center;color:var(--ink)}
+.hsearch input:focus{outline:2px solid var(--accent2,#8b465d);outline-offset:1px}
+.hsearch .bx-list{left:auto;right:0;width:min(440px,92vw)}
+@media (max-width:1180px){.hsearch{flex-basis:150px}.menu a.mtop,.mbtn{padding:8px 9px}}
+@media (max-width:900px){.top .wrap{flex-wrap:wrap;row-gap:6px}.hsearch{order:10;flex:1 1 100%;margin:0 0 10px}.hsearch .bx-list{left:0;right:0;width:auto}}
