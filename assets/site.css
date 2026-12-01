@@ -706,3 +706,7 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 /* Cabecera: buscador compacto (lupa que se despliega) para que quepan todas las secciones y el Blog */
 @media (min-width:901px){.hsearch{flex:0 0 40px;min-width:40px}.hsearch input{width:40px;padding-right:0;cursor:pointer;color:transparent}.hsearch input::placeholder{color:transparent}.hsearch:focus-within input,.hsearch input:not(:placeholder-shown){position:absolute;right:0;top:50%;transform:translateY(-50%);width:280px;padding-right:12px;cursor:text;color:var(--ink);z-index:5}.hsearch:focus-within input::placeholder{color:#76636c}} .menu a.mtop,.mbtn{padding:8px 9px} @media (max-width:1180px){.menu a.mtop,.mbtn{padding:7px 7px;font-size:14px}} @media (max-width:1080px){.menu a.mtop[href$="cuidar-la-piel/"],.menu a.mtop[href$="skin-care/"]{display:none}} @media (max-width:980px){.menu a.mtop,.mbtn{padding:6px 5px;font-size:13.5px}}
 @media (min-width:901px) and (max-width:940px){.menu a.mtop[href$="guias-de-actuacion/"],.menu a.mtop[href$="treatment-guides/"]{display:none}}
+
+/* Menú con «Signos y síntomas» */
+.menu a.mtop,.mbtn{padding:8px 7px;font-size:14.5px} @media (max-width:1180px){.menu a.mtop,.mbtn{padding:6px 6px;font-size:13.5px}} @media (min-width:901px) and (max-width:1000px){.menu a.mtop[href$="guias-de-actuacion/"],.menu a.mtop[href$="treatment-guides/"]{display:none}}
+@media (min-width:901px) and (max-width:940px){.menu a.mtop[href$="cuidar-la-piel/"],.menu a.mtop[href$="skin-care/"]{display:none}}
