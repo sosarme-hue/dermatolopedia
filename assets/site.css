@@ -1,8 +1,8 @@
 /* Dermatolopedia · estilos (base común de la red de enciclopedias)
    Paleta de la portada de Alex: malva rosado + tinta ciruela + oro, serifa de libro para títulos. */
 :root{
-  --bg:#faf7f2; --card:#ffffff; --soft:#f4e8e9; --soft2:#f8f0ee; --ink:#43343c; --mute:#76636c; --line:#e5d9d5;
-  --accent:#8b465d; --accent2:#6e3549; --gold:#aa7b3b; --goldsoft:#f6eddc; --dark:#3d2a33; --darkink:#f4e3e7; --darkmute:#d8bfc6; --onaccent:#ffffff;
+  --bg:#f6f8fa; --card:#ffffff; --soft:#e6eef4; --soft2:#eef3f7; --ink:#22313d; --mute:#5c6c79; --line:#d6e0e8;
+  --accent:#2c5d7c; --accent2:#1f4762; --gold:#b0803a; --goldsoft:#f6eddc; --dark:#1d2e3b; --darkink:#e6eef4; --darkmute:#b9c8d4; --onaccent:#ffffff;
   --okbg:#e2efe3; --kobg:#f4e0df; --warnbg:#fbf1e1; --warnink:#5b3d17;
   --serif: Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
@@ -10,9 +10,9 @@
   --gutr: max(16px, env(safe-area-inset-right, 0px));
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--bg:#1b1317;--card:#261b20;--soft:#3a262e;--soft2:#2f2026;--ink:#f1e5e8;--mute:#c6aeb6;--line:#4a343c;--accent:#eaa6bb;--accent2:#f3c6d3;--gold:#e0b877;--goldsoft:#3a2f17;--dark:#120c0f;--onaccent:#1b1317;--okbg:#1d3b2e;--kobg:#3d2420;--warnbg:#3a2d1c;--warnink:#f1dcc0;color-scheme:dark}
+  :root:not([data-theme="light"]){--bg:#121a21;--card:#1a252e;--soft:#243645;--soft2:#1e2c38;--ink:#e6eef4;--mute:#a9bac7;--line:#34495b;--accent:#8fc0de;--accent2:#b9d8ec;--gold:#e0b877;--goldsoft:#3a2f17;--dark:#0c1218;--onaccent:#121a21;--okbg:#1d3b2e;--kobg:#3d2420;--warnbg:#3a2d1c;--warnink:#f1dcc0;color-scheme:dark}
 }
-:root[data-theme="dark"]{--bg:#1b1317;--card:#261b20;--soft:#3a262e;--soft2:#2f2026;--ink:#f1e5e8;--mute:#c6aeb6;--line:#4a343c;--accent:#eaa6bb;--accent2:#f3c6d3;--gold:#e0b877;--goldsoft:#3a2f17;--dark:#120c0f;--onaccent:#1b1317;--okbg:#1d3b2e;--kobg:#3d2420;--warnbg:#3a2d1c;--warnink:#f1dcc0;color-scheme:dark}
+:root[data-theme="dark"]{--bg:#121a21;--card:#1a252e;--soft:#243645;--soft2:#1e2c38;--ink:#e6eef4;--mute:#a9bac7;--line:#34495b;--accent:#8fc0de;--accent2:#b9d8ec;--gold:#e0b877;--goldsoft:#3a2f17;--dark:#0c1218;--onaccent:#121a21;--okbg:#1d3b2e;--kobg:#3d2420;--warnbg:#3a2d1c;--warnink:#f1dcc0;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -51,7 +51,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mcol li a:hover,.mcol li a.on{background:var(--soft);color:var(--accent)}
 .mall{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-weight:600}
 .mall a{text-decoration:none}
-.lang{font-size:13.5px;font-weight:700;text-decoration:none;border:1px solid #006d70;border-radius:20px;padding:6px 14px;color:#fff;background:#006d70;box-shadow:0 1px 3px rgba(122,47,59,.35);white-space:nowrap}
+.lang{font-size:13.5px;font-weight:700;text-decoration:none;border:1px solid #2c5d7c;border-radius:20px;padding:6px 14px;color:#fff;background:#2c5d7c;box-shadow:0 1px 3px rgba(122,47,59,.35);white-space:nowrap}
 .lang::before{content:"🌐";margin-right:6px;font-size:12px}
 .lang:hover,.lang:focus-visible{background:#13394a;border-color:#13394a;color:#fff}
 @media (prefers-color-scheme: dark){.lang{background:#2a8794;border-color:#2a8794}.lang:hover{background:#4d74bb}}
@@ -682,12 +682,12 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 #examenes{margin-bottom:12px}
 
 /* Rheumatopedia: tono de la portada de Alex */
-.top{background:rgba(247,248,244,.96);backdrop-filter:blur(12px)}
+.top{background:rgba(246,248,250,.96);backdrop-filter:blur(12px)}
 .top .wrap{min-height:70px}
 .eyebrow{letter-spacing:2px;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:700}
 .card{border-radius:18px}
 .phead h1{font-size:clamp(34px,4.4vw,58px);letter-spacing:-1.5px;font-weight:500}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .top{background:rgba(15,31,29,.94)}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .top{background:rgba(18,26,33,.94)}}
 
 /* evita desbordes en móvil: los hijos de la rejilla pueden encogerse */
 .article>*{min-width:0}
@@ -698,7 +698,7 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 /* buscador de la cabecera */
 .hsearch{margin:0 0 0 8px;flex:0 1 190px;min-width:120px;position:relative}
 .hsearch input{width:100%;font:15px var(--sans);padding:8px 12px 8px 32px;border:1px solid var(--line);border-radius:20px;background:var(--bg,#fff) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2376636c' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 4 4'/%3E%3C/svg%3E") no-repeat 11px center;color:var(--ink)}
-.hsearch input:focus{outline:2px solid var(--accent2,#8b465d);outline-offset:1px}
+.hsearch input:focus{outline:2px solid var(--accent2,#1f4762);outline-offset:1px}
 .hsearch .bx-list{left:auto;right:0;width:min(440px,92vw)}
 @media (max-width:1180px){.hsearch{flex-basis:150px}.menu a.mtop,.mbtn{padding:8px 9px}}
 @media (max-width:900px){.top .wrap{flex-wrap:wrap;row-gap:6px}.hsearch{order:10;flex:1 1 100%;margin:0 0 10px}.hsearch .bx-list{left:0;right:0;width:auto}}

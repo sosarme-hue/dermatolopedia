@@ -297,7 +297,7 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
   document.addEventListener('avisocookies',function(e){if(e.detail&&e.detail.estadisticas)cargar();else{if(window.gaCargado)gtag('consent','update',{analytics_storage:'denied'});borrar();}});
 })();
 /* Aviso de cookies: configuración (versión 2, la misma que las otras webs con Google Analytics) */
-window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#006d70",texto:"#ffffff",version:2,textos:{
+window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#2c5d7c",texto:"#ffffff",version:2,textos:{
   es:{p:'Por ahora solo usamos lo necesario para que la web funcione: las estadísticas (Google Analytics) todavía no están activas y, si algún día se activan, solo se cargarán con tu permiso. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
   en:{p:'For now we only use what is needed for the site to work: statistics (Google Analytics) are not active yet and, if they are ever switched on, they will only load with your permission. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
 /* Aviso de cookies (RGPD / LSSI) · común a celebraciones.org, catdogpedia.com y worldwinepedia.com · 2026-11-08
