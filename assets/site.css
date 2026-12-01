@@ -710,3 +710,20 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 /* Menú con «Signos y síntomas» */
 .menu a.mtop,.mbtn{padding:8px 7px;font-size:14.5px} @media (max-width:1180px){.menu a.mtop,.mbtn{padding:6px 6px;font-size:13.5px}} @media (min-width:901px) and (max-width:1000px){.menu a.mtop[href$="guias-de-actuacion/"],.menu a.mtop[href$="treatment-guides/"]{display:none}}
 @media (min-width:901px) and (max-width:940px){.menu a.mtop[href$="cuidar-la-piel/"],.menu a.mtop[href$="skin-care/"]{display:none}}
+
+/* Aviso general breve en las fichas */
+.disclaim{background:none!important;color:var(--mute)!important;border-left:3px solid var(--line);border-radius:0!important;padding:2px 0 2px 12px!important;font-size:13.5px!important;margin:0 0 16px!important}
+.nav-explore{white-space:nowrap}
+
+/* Dos niveles de lectura en las fichas */
+.niveles{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--soft2)}
+.niveles button{font:600 14px/1.2 var(--sans);padding:9px 14px;border-radius:999px;border:1px solid var(--accent);background:var(--card);color:var(--accent);cursor:pointer}
+.niveles button[aria-pressed="true"]{background:var(--accent);color:var(--onaccent)}
+.niveles .nv-note{flex-basis:100%;margin:4px 2px 0;font-size:13.5px;color:var(--mute)}
+.nv-tag{display:inline-block;margin:26px 0 -14px;font:700 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.nv-panel{margin:30px 0;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;background:var(--card)}
+.nv-panel .nv-h{margin:0 0 10px;font-size:22px}
+.nv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 22px}
+.nv-grid h4{margin:10px 0 4px;font:600 13.5px/1.3 var(--sans);color:var(--mute)}
+.nv-grid ul{margin:0;padding-left:18px}
+html.nv-gen [data-nivel="pro"]{display:none!important}

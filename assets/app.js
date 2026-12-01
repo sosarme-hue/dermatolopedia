@@ -34,6 +34,23 @@
     });
   }
 
+
+  // dos niveles de lectura en las fichas (se recuerda la elección en este navegador)
+  var nv = $(".niveles");
+  if (nv) {
+    var setNv = function (v) {
+      document.documentElement.classList.toggle("nv-gen", v === "gen");
+      $$("button", nv).forEach(function (x) { x.setAttribute("aria-pressed", x.getAttribute("data-nv") === v); });
+      $$("[data-solo]", nv).forEach(function (x) { x.hidden = x.getAttribute("data-solo") !== v; });
+      try { localStorage.setItem("nivel", v); } catch (e) {}
+    };
+    var ini = "gen";
+    try { ini = localStorage.getItem("nivel") || "gen"; } catch (e) {}
+    if (/^#(diagnostico|seguimiento|diagnosis|follow-up)/.test(location.hash)) ini = "pro";
+    setNv(ini);
+    nv.addEventListener("click", function (e) { var b = e.target.closest("button[data-nv]"); if (b) setNv(b.getAttribute("data-nv")); });
+  }
+
   // filtros de áreas y figuras
   $$('[data-filter="areas"]').forEach(function (f) {
     var grid = f.nextElementSibling;
